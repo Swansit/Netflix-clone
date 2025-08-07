@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(Netflix_background_image.jpg);
+    background-size: max(1200px, 100vw);
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 644px;
+    position: relative;
+}
+
+.main .box {
+    height: 644px;
+    width: 100vw;
+    opacity: 0.75;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+.hero {
+    color: white;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    padding: 0 30px;
+}
+
+nav {
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+
+}
+
+nav span img {
+    color: rgb(252, 0, 0);
+    width: 150px;
+    position: relative;
+    z-index: 10;
+}
+
+nav .button-group {
+    position: relative;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.hero .one {
+    font-size: 58px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.hero .two {
+    font-size: 58px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.hero .three {
+    font-size: 19px;
+    padding: 20px 0px;
+    font-weight: 650;
+    text-align: center;
+}
+
+.hero .four {
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(46, 44, 44);
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: 550;
+    cursor: pointer;
+}
+
+.btn-lang {
+    border: 1px solid #ffffff69;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 550;
+    padding: 7px 30px;
+}
+
+.eg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-red {
+    background-color: rgb(255, 9, 21);
+    border: none;
+    border-radius: 4px;
+    color: white;
+    padding: 14px 40px;
+    font-size: 25px;
+}
+
+.btn-red-sm {
+    background-color: rgb(255, 9, 21);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 550;
+    padding: 8px 20px;
+}
+
+.main input {
+    padding: 14px 100px;
+    font-size: 17px;
+    border-radius: 4px;
+    padding-left: 17px;
+    height: 26px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+}
+
+.secimg {
+    position: relative;
+}
+
+.secimg img {
+    width: 555px;
+    position: relative;
+    z-index: 10;
+}
+
+.secimg video {
+    position: absolute;
+    top: 84px;
+    right: 10px;
+    width: 470px;
+}
+
+.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
+
+.first>div :nth-child(1) {
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+.first>div :nth-child(2) {
+    font-size: 24px;
+}
+
+.third .secimg video {
+    position: absolute;
+    top: 72px;
+    right: 0;
+    width: 480px;
+}
+
+.faq {
+    background-color: black;
+    color: white;
+    padding: 34px;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 48px;
+    padding-bottom: 16px;
+}
+
+.faqbox {
+    transition: all 0.2s ease-out;
+    font-size: 24px;
+    display: flex;
+    background-color: #313030;
+    justify-content: space-between;
+    padding: 24px;
+    max-width: 65vw;
+    margin: 10px auto;
+    cursor: pointer;
+}
+
+.faqbox:hover {
+    background-color: #3e3d3d;
+}
+
+.hero1 {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.hero1 .eg {
+    padding-top: 16px;
+}
+
+.hero1 input {
+    padding: 14px 100px;
+    font-size: 17px;
+    border-radius: 4px;
+    padding-left: 17px;
+    height: 27px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    width: 400px;
+}
+
+footer {
+    max-width: 80vw;
+    margin: auto;
+    padding: 34px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-item a {
+    color: #a3a1a1;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.q {
+    padding-bottom: 55px;
+    color: #a3a1a1;
+}
+
+.q a {
+    color: #a3a1a1;
+    font-weight: 500;
+}
+
+.footer-button {
+    padding: 60px 42px 0 0;
+}
+
+.ni {
+    color: #a3a1a1;
+    padding: 42px 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.last {
+    color: #a3a1a1;
+    font-size: 13px;
+}
+
+.last a {
+    color: #5995f7;
+}
+
+@media screen and (max-width: 1300px) {
+    nav{
+        max-width: 90vw;
+    }
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 23px;
+    }
+
+    .secimg img{
+        width: 365px;
+    }
+
+    .secimg video{
+        width: 305px;
+    }
+
+    .hero .one{
+        font-size: 32px;
+    }
+
+    .hero .two{
+        font-size: 32px;
+    }
+
+    .hero .three{
+        font-size: 18px;
+    }
+
+    .hero .four{
+        font-size: 12px;
+    }
+
+    .faq h2{
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 620px) {
+    .eg{
+        flex-direction: column;
+    }
+
+    .hero1 input{
+        width: 200px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .main{
+        width: 100vw;
+    }
+}
+
+@media screen and (max-width: 389px) {
+    nav{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
